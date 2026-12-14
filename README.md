@@ -9,5 +9,9 @@ My PCB and im happy it turned out good
 This is my back side of the pcb, All the diodes are at back
 <img width="397" height="266" alt="image" src="https://github.com/user-attachments/assets/5b3ce016-be22-4d40-9b5b-306f38a0e0f7" />
 this is the front, all the main componets are here and mousebites
-
+planned FirmWare:
+Firmware= QMK
+links:
+https://github.com/qmk/qmk_firmware
+https://docs.qmk.fm/platformdev_rp2040
 
